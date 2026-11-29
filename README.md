@@ -3,7 +3,14 @@
 一款基于 **PySide6** 与模块化插件架构全新编写的桌面科研工作台，集成了化学计量与当量换算、BET 比表面积（Rouquerol-Osterrieth 5 项一致性判据）分析、MOF 缺陷数定量（TGA 平台法 + 1H NMR 峰面积比法）以及消解核磁多峰基团定量。
 
 > **版本管理说明**：全局版本号唯一数据源位于 `core/version.py`（`APP_VERSION`），历史变更见 `CHANGELOG.md`。每次升级只需修改 `core/version.py` 并运行 `build_exe.ps1`，窗口标题栏、侧边栏关于弹窗、导出报告及 `.exe` 文件属性版本号均会自动同步。
+## 📥 免安装 Windows 可执行版 (`.exe`) 下载说明
 
+如果你不想配置 Python 环境，可以直接下载打包好的 Windows 免安装绿色版：
+
+1. 点击右侧边栏的 **Releases**，或直接点击此处跳转 👉 **[下载最新版本 ChemLab Studio (Windows x64)](../../releases/latest)**
+2. 在页面底部的 **Assets（附件）** 栏中，点击下载 `ChemLabStudio-v1.3.0-Win64.zip`（请勿只下载源码 Source code）。
+3. 下载完成后，**将整个压缩包完整解压**到任意文件夹（注意：请勿不解压直接在压缩包内双击，也不要把 `ChemLabStudio.exe` 单独拖出文件夹，需保留同级 `_internal` 依赖目录）。
+4. 双击文件夹内的 **`ChemLabStudio.exe`** 即可直接启动（无 CMD 黑框，默认纯离线运行）。
 ## 核心特性
 
 1. **模块化插件架构 (`core/plugin_base.py`)**
